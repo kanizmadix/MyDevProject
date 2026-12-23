@@ -21,7 +21,7 @@ html, body {
   color: #fff;
 }
 
-.login-box h2 {
+.login-box h1 {
   margin-bottom: 30px;
   font-size: 24px;
 }
@@ -63,7 +63,7 @@ html, body {
 }
 
 /* Submit Button Styling */
-.login-box a {
+.login-box button {
   display: inline-block;
   margin-top: 20px;
   padding: 10px 20px;
@@ -78,7 +78,19 @@ html, body {
   transition: background 0.3s, color 0.3s;
 }
 
-.login-box a:hover {
+.login-box button:hover {
   background: #03e9f4;
   color: #121212;
 }
+
+* { box-sizing: border-box; }
+body { width: 100%; min-height: 100svh; height: auto; padding: 12px; }
+html { display: block; height: auto; }
+.login-box { width: min(100%, 420px); padding: clamp(16px, 5vw, 40px); }
+form { margin-top: 36px; }
+.user-box label { font-size: 14px; }
+button { cursor: pointer; }
+output { display: block; margin-top: 12px; }
+:focus-visible { outline: 2px solid #03e9f4; outline-offset: 3px; }
+.user-box input:focus-visible { outline: 2px solid #03e9f4; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

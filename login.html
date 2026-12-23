@@ -1,27 +1,29 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Login</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; form-action 'none'; connect-src 'none'">
+  <title>Login form demo</title>
   <link rel="stylesheet" href="./style.css">
+  <script defer src="./demo.js"></script>
 </head>
 <body>
-  <div class="login-box">
-    <h2>Login</h2>
-    <form>
+  <main class="login-box">
+    <h1>Login preview</h1>
+    <p>Use sample values only. This demo checks input locally and never signs you in.</p>
+    <form autocomplete="off">
       <div class="user-box">
-        <input type="text" name="username" required>
-        <label>Username</label>
+        <input type="text" id="alias" required pattern=".*\S.*">
+        <label for="alias">Sample username</label>
       </div>
       <div class="user-box">
-        <input type="password" name="password" required>
-        <label>Password</label>
+        <input type="password" id="sample" required minlength="8" autocomplete="new-password">
+        <label for="sample">Sample password (8+ characters)</label>
       </div>
-      <a href="#">
-        Submit
-      </a>
+      <button type="submit">Check form</button>
+      <output aria-live="polite"></output>
     </form>
-  </div>
+  </main>
 </body>
 </html>
